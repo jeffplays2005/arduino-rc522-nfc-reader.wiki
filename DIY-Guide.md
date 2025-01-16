@@ -1,6 +1,10 @@
 # DIY Guide
 A guide on building this yourself!
 
+> [!NOTE]
+> I highly recommend ordering your PCBs with [PCBWay](https://pcbway.com/g/rDWuzI), the sponsor of my PCB prototypes in this project!
+> Every user who joins PCBWay gets a $5 coupon on their first order! 
+
 # Materials needed
 * Arduino Nano ATMega328P
 * PCB
